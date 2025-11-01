@@ -5,8 +5,8 @@ spring:
     config:
       server:
         git:
-          uri: https://github.com/musti-ozer/4.5-project-master.git
-          default-label: master
+          uri: https://github.com/musti-ozer/4.5-microservice.git
+          default-label: main
           search-paths: 
             - configurations/
             - configurations/{application}
